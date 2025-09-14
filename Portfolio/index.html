@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Kige Derrick</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: rgb(214, 247, 252);
+      color: #000;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    h3, h4 {
+      margin: 5px 0;
+    }
+
+
+    /* Header Section */
+    .header {
+      text-align: center;
+      padding: 30px 20px 20px 20px;
+      background-color: #e0f7fa;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #004080;
+      margin-bottom: 15px;
+    }
+
+    .tagline {
+      font-style: italic;
+      color: #004080;
+      margin-top: 10px;
+    }
+
+
+    table {
+      width: 90%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border: 2px solid #004080;
+    }
+
+    th {
+      background-color: gold;
+      color: blue;
+    }
+
+    td {
+      background-color: #ffffff;
+      color: #000;
+    }
+
+    /* Skills Section */
+    .skills-section {
+      width: 90%;
+      margin: 20px auto;
+    }
+
+    .skills-section ul.skills {
+      padding-left: 20px;
+      margin-bottom: 15px;
+    }
+
+   
+    @media (max-width: 768px) {
+      table, .skills-section {
+        width: 100%;
+      }
+    }
+
+footer {
+  background-color: blue;
+  display: flex;
+  padding: 10px;
+  gap: 5px; 
+  color: white;
+}
+
+
+.footer-column {
+  flex: 1;
+  min-width: 150px;
+}
+
+.footer-column a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 3
+}
+
+
+.footer-column a:hover {
+  color: gold;
+}
+
+h3{
+  color: blue;
+}
+
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <section class="header">
+    <img src="k.jpg" alt="Profile Photo" class="profile-pic">
+    <h3>KIIGE DERRICK</h3>
+    <h4>Web Developer | Bachelor of Information Technology Student</h4>
+    <p>📧 Email: kiigederrick75@gmail.com | 📱 Tel: +256 779 993 699</p>
+    <p>📍 Kampala, Uganda</p>
+    <p class="tagline">“Passionate about building dynamic and user-friendly web applications.”</p>
+  </section>
+
+  <hr>
+
+  <!-- Education -->
+  <section class="education">
+    <h3>Education Background</h3>
+    <table>
+      <tr>
+        <th>Year</th>
+        <th>Level</th>
+        <th>Institution</th>
+        <th>Award</th>
+      </tr>
+      <tr>
+        <td>2007-2013</td>
+        <td>Primary</td>
+        <td>Dayspring Elementary School</td>
+        <td>Primary Leaving Examinations</td>
+      </tr>
+      <tr>
+        <td>2014-2017</td>
+        <td>O'Level</td>
+        <td>Busede Seed Secondary School</td>
+        <td>Uganda Certificate of Education</td>
+      </tr>
+      <tr>
+        <td>2018-2019</td>
+        <td>A'Level</td>
+        <td>Busede Seed Secondary School</td>
+        <td>Uganda Advanced Certificate of Education</td>
+      </tr>
+      <tr>
+        <td>2023-</td>
+        <td>University</td>
+        <td>Bugema University</td>
+        <td>Bachelor of Information Technology</td>
+      </tr>
+    </table>
+  </section>
+
+  <hr>
+
+  <!-- Key Skills and Competencies -->
+  <section class="skills-section">
+    <h3>Key Skills and Competencies</h3>
+
+    <h4>Programming Languages</h4>
+    <ul class="skills">
+      <li>HTML, CSS, </li>
+      <li>Python </li>
+      <li>PHP </li>
+      <li>SQL </li>
+    </ul>
+
+    <h4>Web & Software Development</h4>
+    <ul class="skills">
+      <li>Web application development</li>
+      <li>Desktop application development</li>
+      <li>Responsive website design</li>
+      <li>Database management</li>
+      <li>Website hosting and deployment</li>
+    </ul>
+
+    <h4>Tools & Technologies</h4>
+    <ul class="skills">
+      <li>Flask, </li>
+      <li>MySQL</li>
+      <li>Git & GitHub</li>
+      <li>Photoshop</li>
+      <li>VS Code, pycharm</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- Footer: Social Media & Contact in Columns -->
+  <footer>
+    <div class="footer-column">
+      <h4>Connect with me</h4>
+      <a href="https://wa.me/256779993699" target="_blank">WhatsApp</a>
+      <a href="mailto:kiigederrick75@gmail.com">Email</a>
+    <a href="tel:+256779993699" target="_">Call Me</a>
+
+     
+    </div>
+
+    <div class="footer-column">
+      <h4>Contact Info</h4>
+      <p>📧 Email: kiigederrick75@gmail.com</p>
+      <p>📱 Tel: +256 779 993 699</p>
+      <p>📍 Jinja, Uganda</p>
+    </div>
+
+
+     <div class="footer-column">
+      <h4>Services</h4>
+     <ul class="skills" style="list-style: none;">
+      <li>Web application development</li>
+      <li>Desktop application development</li>
+      <li>Responsive website design</li>
+      <li>Database management</li>
+      <li>Website hosting and deployment</li>
+    </ul>
+    </div>
+  </footer>
+
+  </footer>
+
+
+</body>
+</html>
